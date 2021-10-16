@@ -7,6 +7,7 @@ A userscript that adds agent assignment to note
 
 ## Screenshots
 
+![demo](https://user-images.githubusercontent.com/19590194/137575752-1af5e795-b9ee-42c4-a507-80eccc2e637f.gif)
 
 [ftna-raw]: https://raw.githubusercontent.com/jinhucheung/freshdesk-userscripts/main/freshdesk-ticket-note-agent.user.js
 [ftna-gf]: https://greasyfork.org/en/scripts/433975-freshdesk-ticket-note-agent
